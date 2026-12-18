@@ -13,7 +13,7 @@ A modular, three-panel **Conky + Cairo Lua** desktop widget suite for **Zorin OS
 - **Floating EPCOT Center Crown Clock (`conky_center.conf`)** — Displays live time and date in the iconic **`Prototype`** EPCOT signage typeface above a luminous crown arc uniting both side wings.
 - **Custom Vector Emblems & Telemetry Rings** — Classic 5-ring **EPCOT Center** emblem on the left, **World Celebration** triangulated Spaceship Earth medallion on the right, and glowing circular **CPU & RAM** arc gauges.
 - **Standalone Python 3 Widgets (stdlib only, zero `pip` installs)**:
-  - **Weather** (`weather.py`) — Live conditions, temperature, feels-like, and wind via `wttr.in`.
+  - **Weather** (`weather.py`) — Auto-detects your current location (with optional manual city override in `.env`) and shows live conditions, temperature, feels-like, and wind via `wttr.in`.
   - **Todoist Today** (`todoist.py`) — Up to 5 today/overdue tasks via Todoist Unified API v1.
   - **Multi-League Scoreboard** (`sports.py`) — Live, upcoming, and recent scores via ESPN public JSON endpoints (CFB, MBB, NBA, NFL, MLB — easily customizable).
   - **Disney World Wait Times** (`disney_waits.py`) — Live standby waits & `DOWN`/`CLOSED`/`REFURB` status via ThemeParks.wiki v1 (no API key required, auto-caches attraction UUIDs).
@@ -69,13 +69,14 @@ What `./install.sh` does:
 
 ## Customization
 
-### 1. Weather City & Todoist Token (`~/.config/conky/.env`)
-Edit `~/.config/conky/.env`:
+### 1. Todoist Token & Optional Weather Override (`~/.config/conky/.env`)
+Weather **auto-detects your current location** out of the box (including the city label beside `EPCOT CENTER`). To enable Todoist or pin a specific city, edit `~/.config/conky/.env`:
 
 ```env
 TODOIST_API_TOKEN=your_personal_token_here
-WEATHER_LOCATION=Orlando,FL
-WEATHER_CITY_LABEL=ORLANDO, FL
+# Leave as "auto" (or blank) for automatic current location:
+WEATHER_LOCATION=auto
+WEATHER_CITY_LABEL=
 ```
 
 Then restart: `~/.config/conky/start.sh`
