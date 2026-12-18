@@ -1,0 +1,18 @@
+# Secrets & personal environment files
+.env
+conky/.env
+
+# Runtime caches & logs
+conky.log
+conky/conky.log
+conky/scripts/disney_ids.json
+*.pid
+*.tmp
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS clutter
+.DS_Store
+Thumbs.db

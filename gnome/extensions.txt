@@ -1,0 +1,23 @@
+# GNOME Shell Extensions Used in This Zorin OS 18.2 Setup
+# Install third-party extensions via Extension Manager (Flatpak) or https://extensions.gnome.org/
+
+## Visual & Shell Polish
+zorin-taskbar@zorinos.com                          # Built-in Zorin floating dock (see apply-dock-theme.sh)
+blur-my-shell@aunetx                               # Frosted glass blur across GNOME overview, panel & popups
+just-perfection-desktop@just-perfection            # Clean GNOME Shell UI spacing and visibility tweaks
+user-theme@gnome-shell-extensions.gcampax.github.com # Custom GNOME Shell theme support (ZorinBlue-Dark)
+dynamic-music-pill@andbal                          # Floating/top-bar dynamic media pill
+lilypad@shendrew.github.io                         # Groups top-bar system tray icons cleanly
+system-monitor@gnome-shell-extensions.gcampax.github.com # Minimal top-bar system telemetry
+zorin-tiling-shell@zorinos.com                     # Built-in Zorin tiling layout shell
+zorin-magic-lamp-effect@zorinos.com                # Built-in Zorin minimize effect
+zorin-window-move-effect@zorinos.com               # Built-in Zorin wobbly/move effect
+
+## Optional Utility Extensions
+pip-on-top@rafostar.github.io                      # Keeps Picture-in-Picture windows above others
+add-to-desktop@tommimon.github.com                 # Quick desktop app shortcuts
+steal-my-focus-window@steal-my-focus-window        # Removes "Window is ready" focus delay
+drive-menu@gnome-shell-extensions.gcampax.github.com # Removable drive eject menu
+zorin-connect@zorinos.com                          # Built-in phone/desktop sync (GSConnect)
+zorin-appindicator@zorinos.com                     # Built-in tray icon support
+x11gestures@joseexposito.github.io                 # Touchpad gestures
